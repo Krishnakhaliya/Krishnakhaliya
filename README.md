@@ -1,4 +1,3 @@
-
 # Hi, I'm Krishna Khaliya 👋
 
 ### Data Analytics Student | Aspiring Data Analyst
