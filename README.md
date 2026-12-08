@@ -77,10 +77,6 @@ To build a career in Data Analytics by developing strong analytical skills and t
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Krishnakhaliya&layout=compact&theme=tokyonight" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=Krishnakhaliya&theme=tokyonight" />
 </p>
 
