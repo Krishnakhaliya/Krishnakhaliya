@@ -83,3 +83,22 @@ To build a career in Data Analytics by developing strong analytical skills and t
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Krishnakhaliya&theme=tokyonight" />
 </p>
+
+
+---
+
+## 🌐 Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/krishna-khaliya-45ab3143b/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+</p>
+
+## 👀 Profile Visitors
+
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=Krishnakhaliya&label=Profile%20Views&color=blue&style=for-the-badge" />
+</p>
+
+---
