@@ -1,16 +1,32 @@
-## Hi there 👋
 
-<!--
-**Krishnakhaliya/Krishnakhaliya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Krishna Khaliya 👋
 
-Here are some ideas to get you started:
+### Data Analytics Student | Aspiring Data Analyst
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a Data Analytics student passionate about transforming raw data into meaningful insights and supporting data-driven decision-making.
+
+### 🎓 Education
+- BSc – Data Analytics (Currently Pursuing)
+
+### 💻 Technical Skills
+- Microsoft Excel
+- SQL
+- Python
+- Power BI
+
+### 📊 Areas of Interest
+- Data Cleaning
+- Data Analysis
+- Data Visualization
+- Dashboard Development
+- Business Intelligence
+
+### 📚 Currently Learning
+- Advanced SQL
+- Python for Data Analysis
+- Data Visualization
+
+### 🔗 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/krishna-khaliya-45ab3143b/
+
+
